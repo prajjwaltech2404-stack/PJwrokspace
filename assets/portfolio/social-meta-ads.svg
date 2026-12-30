@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Meta Ads Campaign Placeholder">
+  <rect width="800" height="600" fill="#E3F1F0"/>
+  <rect x="86" y="76" width="628" height="448" rx="24" fill="#FFFFFF" stroke="#C6DCDC" stroke-width="2"/>
+  <rect x="122" y="114" width="210" height="32" rx="16" fill="#E3F1F0"/>
+  <text x="227" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#0B6B68" letter-spacing="1">META ADS CAMPAIGN</text>
+  <rect x="122" y="176" width="168" height="110" rx="14" fill="#063B3A"/>
+  <text x="142" y="212" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#B6D8D7">ROAS</text>
+  <text x="142" y="256" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#FFFFFF">4.8x</text>
+  <rect x="310" y="176" width="168" height="110" rx="14" fill="#0B6B68"/>
+  <text x="330" y="212" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#C7E8E6">LEADS</text>
+  <text x="330" y="256" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#FFFFFF">320+</text>
+  <rect x="498" y="176" width="180" height="110" rx="14" fill="#F4F8F8" stroke="#CBDCDC"/>
+  <text x="518" y="212" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#4B5E5E">REACH</text>
+  <text x="518" y="256" font-family="system-ui, sans-serif" font-weight="800" font-size="36" fill="#063B3A">86K</text>
+  <rect x="122" y="314" width="556" height="170" rx="16" fill="#F4F8F8"/>
+  <polyline points="154,442 246,412 332,424 420,368 516,382 640,334" fill="none" stroke="#0B6B68" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="368" r="8" fill="#063B3A"/>
+  <circle cx="640" cy="334" r="9" fill="#0B6B68" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="400" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#0B6B68" letter-spacing="1.4">SOCIAL PERFORMANCE SAMPLE CREATIVE</text>
+</svg>

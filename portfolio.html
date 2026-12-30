@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — PJ Workspace</title>
+  <meta name="description" content="Explore branding, social media creatives, responsive websites, and short-form video edits by PJ Workspace." />
+  <meta name="theme-color" content="#0B6B68" />
+  <link rel="icon" type="image/png" href="./assets/pj-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="./index.html" class="nav-brand" aria-label="PJ Workspace Home" data-cursor-label="Home">
+        <img src="./assets/pj-mark.png" alt="PJ Workspace logo mark" class="nav-logo-mark" width="42" height="42" />
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">PJ Workspace</span>
+          <span class="nav-brand-tag">Digital Marketing • Design • Web</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./services.html" class="nav-link">Services</a>
+        <a href="./portfolio.html" class="nav-link active" aria-current="page">Portfolio</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="./contact.html" class="btn btn-primary btn-sm btn-magnetic" data-cursor-label="Live">Get Started</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="./index.html" class="nav-link">Home</a>
+    <a href="./services.html" class="nav-link">Services</a>
+    <a href="./portfolio.html" class="nav-link active">Portfolio</a>
+    <a href="./about.html" class="nav-link">About</a>
+    <a href="./contact.html" class="nav-link">Contact</a>
+    <a href="./contact.html" class="btn btn-primary">Get Started</a>
+  </nav>
+
+  <main>
+    <section class="page-hero" data-hero-stage>
+      <div class="container page-hero-inner">
+        <span class="eyebrow" data-artboard-item data-drag-x="-16" data-drag-y="16" data-snap-label="Live">
+          <span class="eyebrow-dot"></span> Selected Work
+        </span>
+        <h1 data-artboard-item data-drag-x="-22" data-drag-y="20" data-drag-r="-1.2" data-snap-label="Snap!">
+          Logos, Banners &amp; <span class="text-teal">Poster Designs</span>
+        </h1>
+        <p data-artboard-item data-drag-x="14" data-drag-y="20" data-snap-label="Align">
+          Real client work created for brands across the UAE, Saudi Arabia, Europe, and India. Filter by category or click any piece to inspect it in full detail.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="group" aria-label="Filter portfolio projects" data-artboard-item data-drag-y="18" data-snap-label="Snap!">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-cursor-label="Filter">All (16)</button>
+          <button type="button" class="filter-btn" data-filter="logos" aria-pressed="false" data-cursor-label="Filter">Logos (2)</button>
+          <button type="button" class="filter-btn" data-filter="banners" aria-pressed="false" data-cursor-label="Filter">Banners (2)</button>
+          <button type="button" class="filter-btn" data-filter="posters" aria-pressed="false" data-cursor-label="Filter">Posters (12)</button>
+        </div>
+
+        <!-- Portfolio Gallery Grid (loaded from ./assets/portfolio/logos, /banners, /posters) -->
+        <div class="grid-3" id="portfolio-grid">
+          <!-- Logos (2) -->
+          <article class="work-card work-card--logo" tabindex="0" role="button" aria-label="Inspect Mutabba &amp; Enjaz Logo Design"
+            data-category="logos"
+            data-label="Logos"
+            data-title="Mutabba &amp; Enjaz — Business Services Logo"
+            data-type="Corporate Crest &amp; Monogram Logo"
+            data-tools="Adobe Illustrator"
+            data-desc="Classic emblem logo combining scales of justice, laurel wreath, and an intertwined ME monogram crafted for a business consultancy brand."
+            data-img="./assets/portfolio/logos/logo-01.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="-18" data-drag-y="24" data-drag-r="-1.4" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/logos/logo-01.jpeg" alt="Mutabba &amp; Enjaz logo design" loading="lazy" />
+              <span class="work-badge">Logo</span>
+            </div>
+            <div class="work-body">
+              <h3>Mutabba &amp; Enjaz</h3>
+              <p>Business Services Crest Logo</p>
+            </div>
+          </article>
+
+          <article class="work-card work-card--logo" tabindex="0" role="button" aria-label="Inspect Al Bayan Soft Tech Logo Design"
+            data-category="logos"
+            data-label="Logos"
+            data-title="Al Bayan Soft Tech — Tech Brand Logo"
+            data-type="Modern Geometric Monogram Identity"
+            data-tools="Adobe Illustrator"
+            data-desc="Minimal pixel-accented AB monogram and clean corporate wordmark designed for a modern software and technology company."
+            data-img="./assets/portfolio/logos/logo-02.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="16" data-drag-y="24" data-drag-r="1.4" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/logos/logo-02.jpeg" alt="Al Bayan Soft Tech logo design" loading="lazy" />
+              <span class="work-badge">Logo</span>
+            </div>
+            <div class="work-body">
+              <h3>Al Bayan Soft Tech</h3>
+              <p>Geometric Tech Monogram</p>
+            </div>
+          </article>
+
+          <!-- Posters (Featured row pairing) -->
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Capital Restaurant Grand Re-Opening Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Capital Restaurant — Grand Re-Opening"
+            data-type="Hospitality Launch Flyer &amp; Social Poster"
+            data-tools="Adobe Photoshop, Illustrator"
+            data-desc="Vibrant Ramadan grand re-opening poster featuring diamond-framed food photography, clear timing blocks, and strong hospitality branding for Sarajevo."
+            data-img="./assets/portfolio/posters/Poster%2012.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="18" data-drag-y="22" data-drag-r="1.5" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%2012.jpeg" alt="Capital Restaurant Grand Re-Opening poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Capital Restaurant Re-Opening</h3>
+              <p>Sarajevo • Launch Flyer</p>
+            </div>
+          </article>
+
+          <!-- Ultra-Wide Banners (2) -->
+          <article class="work-card work-card--wide" tabindex="0" role="button" aria-label="Inspect Bait Al Nokhada Saudi Event Show Light Banner"
+            data-category="banners"
+            data-label="Banners"
+            data-title="Bait Al Nokhada — Saudi Event Show (Light Banner)"
+            data-type="Bilingual EN/AR Exhibition Event Banner"
+            data-tools="Adobe Illustrator, Photoshop"
+            data-desc="Crisp bilingual English &amp; Arabic event exhibition banner created for Bait Al Nokhada (Stand B30, The Arena, Riyadh, Saudi Arabia)."
+            data-img="./assets/portfolio/banners/banner-01.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="-16" data-drag-y="22" data-drag-r="-0.8" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/banners/banner-01.jpeg" alt="Bait Al Nokhada Saudi Event Show light bilingual banner" loading="lazy" />
+              <span class="work-badge">Banner</span>
+            </div>
+            <div class="work-body">
+              <h3>Saudi Event Show — Light Edition</h3>
+              <p>Bait Al Nokhada • Riyadh, Saudi Arabia (Bilingual EN/AR)</p>
+            </div>
+          </article>
+
+          <!-- Poster beside banner? Keep paired cleanly by placing both wide banners together! -->
+          <article class="work-card work-card--wide" tabindex="0" role="button" aria-label="Inspect Bait Al Nokhada Saudi Event Show Dark Banner"
+            data-category="banners"
+            data-label="Banners"
+            data-title="Bait Al Nokhada — Saudi Event Show (Dark Banner)"
+            data-type="Bilingual EN/AR Exhibition Hero Banner"
+            data-tools="Adobe Illustrator, Photoshop"
+            data-desc="Dark skyline edition exhibition banner combining Riyadh architecture visuals, Arabic/English event branding, and crisp stand details for Bait Al Nokhada."
+            data-img="./assets/portfolio/banners/banner-02.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="16" data-drag-y="22" data-drag-r="0.8" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/banners/banner-02.jpeg" alt="Bait Al Nokhada Saudi Event Show dark bilingual banner" loading="lazy" />
+              <span class="work-badge">Banner</span>
+            </div>
+            <div class="work-body">
+              <h3>Saudi Event Show — Dark Edition</h3>
+              <p>Bait Al Nokhada • Riyadh, Saudi Arabia (Bilingual EN/AR)</p>
+            </div>
+          </article>
+
+          <!-- Remaining Posters (11) -->
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Tiandy Thermal Imaging Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Tiandy Thermal Imaging — Product Ad"
+            data-type="Social Media Campaign Poster"
+            data-tools="Adobe Photoshop, Illustrator"
+            data-desc="High-contrast thermal imaging product creative designed for G9 Electronics CO.LLC (Authorized Tiandy Distributor, UAE)."
+            data-img="./assets/portfolio/posters/Poster%201.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="-16" data-drag-y="24" data-drag-r="-1.2" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%201.jpeg" alt="Tiandy Thermal Imaging poster for G9 Electronics UAE" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Thermal Imaging Campaign</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Home CCTV Showcase Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Home CCTV — Camera Range Poster"
+            data-type="Social Media Product Poster"
+            data-tools="Adobe Photoshop"
+            data-desc="Multi-product architectural showcase highlighting bullet, dome, turret, PTZ, and wireless CCTV cameras for G9 Electronics UAE."
+            data-img="./assets/portfolio/posters/Poster%202.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="0" data-drag-y="26" data-drag-r="1.1" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%202.jpeg" alt="Home CCTV showcase poster for G9 Electronics UAE" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Home CCTV Range</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect 4MP Motorized IR Dome Camera Spec Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Tiandy TC-C34KN — Spec Sheet Poster"
+            data-type="Technical Product Feature Poster"
+            data-tools="Adobe Photoshop, Illustrator"
+            data-desc="Clean editorial-style technical spec creative featuring the 4MP Motorized IR Dome camera with crisp feature callouts."
+            data-img="./assets/portfolio/posters/Poster%203.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="16" data-drag-y="24" data-drag-r="1.4" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%203.jpeg" alt="Tiandy TC-C34KN 4MP dome camera spec poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>4MP IR Dome Spec Creative</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect 24x7 Security Protection Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="24×7 Security Protection — CCTV Ad"
+            data-type="Minimal Social Media Ad Creative"
+            data-tools="Adobe Photoshop"
+            data-desc="Bold monochrome-and-green contrast product advertisement highlighting 24×7 surveillance hardware for G9 Electronics UAE."
+            data-img="./assets/portfolio/posters/Poster%204.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="-16" data-drag-y="24" data-drag-r="-1.2" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%204.jpeg" alt="24x7 Security Protection CCTV poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>24×7 Security Protection</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Dual 2MP Fixed IR Bullet Camera Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Dual 2MP Bullet Camera — Promo Poster"
+            data-type="Social Media Product Launch"
+            data-tools="Adobe Photoshop"
+            data-desc="Dynamic diagonal layout showcasing the Dual 2MP Fixed IR Bullet camera series with high-visibility key specifications."
+            data-img="./assets/portfolio/posters/Poster%205.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="0" data-drag-y="26" data-drag-r="1.1" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%205.jpeg" alt="Dual 2MP Fixed IR Bullet Camera poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Dual 2MP Bullet Camera</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Best Security System Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="View Properties Anytime — Security Ad"
+            data-type="Brand Awareness Social Poster"
+            data-tools="Adobe Photoshop"
+            data-desc="Evening residential surveillance creative highlighting remote monitoring across multi-camera Tiandy setups."
+            data-img="./assets/portfolio/posters/Poster%206.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="16" data-drag-y="24" data-drag-r="1.4" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%206.jpeg" alt="Best Security System poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Remote Security System</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Secure Your House CCTV Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Secure Your House — Residential CCTV"
+            data-type="Social Media Campaign Poster"
+            data-tools="Adobe Photoshop"
+            data-desc="Bright residential home security poster pairing bullet camera hardware with motion detection and built-in mic highlights."
+            data-img="./assets/portfolio/posters/Poster%207.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="-16" data-drag-y="24" data-drag-r="-1.2" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%207.jpeg" alt="Secure Your House CCTV poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Residential CCTV Ad</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Tiandy 70 AED Limited Time Offer Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="TC-C32KN — 70 AED Limited Offer"
+            data-type="Promotional Sales Ad Poster"
+            data-tools="Adobe Photoshop, Illustrator"
+            data-desc="High-urgency Dubai skyline sales creative highlighting discounted pricing, full camera specs, and clear contact callouts."
+            data-img="./assets/portfolio/posters/Poster%208.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="0" data-drag-y="26" data-drag-r="1.1" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%208.jpeg" alt="Tiandy TC-C32KN 70 AED offer poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Limited Offer — 70 AED</h3>
+              <p>G9 Electronics • Dubai, UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Tiandy 66 AED Landscape Offer Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="TC-C32KN — 66 AED Landscape Offer"
+            data-type="Horizontal Promotional Creative"
+            data-tools="Adobe Illustrator, Photoshop"
+            data-desc="Clean split-layout promotional ad designed for horizontal feeds, digital displays, and print handouts."
+            data-img="./assets/portfolio/posters/Poster%209.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="16" data-drag-y="24" data-drag-r="1.4" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%209.jpeg" alt="Tiandy TC-C32KN 66 AED landscape promo" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Landscape Offer — 66 AED</h3>
+              <p>G9 Electronics • UAE</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Capital Restaurant Ramadan Special Menu"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Capital Restaurant — Ramadan Menu"
+            data-type="Print Menu &amp; Restaurant Flyer"
+            data-tools="Adobe Photoshop, Illustrator"
+            data-desc="Structured three-tier Ramadan menu layout with warm hospitality palette, subtle geometric motifs, and appetizing food cutouts for Sarajevo."
+            data-img="./assets/portfolio/posters/Poster%2010.jpeg"
+            data-service="Branding"
+            data-artboard-item data-drag-x="-16" data-drag-y="24" data-drag-r="-1.2" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%2010.jpeg" alt="Capital Restaurant Ramadan special menu flyer" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Ramadan Special Menu</h3>
+              <p>Capital Restaurant • Sarajevo</p>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" role="button" aria-label="Inspect Capital Restaurant Ramadan Re-Launch Poster"
+            data-category="posters"
+            data-label="Posters"
+            data-title="Capital Restaurant — We Are Back Poster"
+            data-type="Hospitality Campaign Social Poster"
+            data-tools="Adobe Photoshop, Canva"
+            data-desc="Warm inviting dining campaign creative announcing Ramadan dining hours for Capital Restaurant, Otaka Sarajevo."
+            data-img="./assets/portfolio/posters/Poster%2011.jpeg"
+            data-service="Social Media"
+            data-artboard-item data-drag-x="0" data-drag-y="26" data-drag-r="1.1" data-snap-label="Snap!" data-cursor-label="Inspect">
+            <div class="work-media">
+              <img src="./assets/portfolio/posters/Poster%2011.jpeg" alt="Capital Restaurant We Are Back Ramadan poster" loading="lazy" />
+              <span class="work-badge">Poster</span>
+            </div>
+            <div class="work-body">
+              <h3>Capital Restaurant Campaign</h3>
+              <p>Sarajevo • Social Poster</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="portfolio-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close" aria-label="Close preview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+
+        <div class="lightbox-preview">
+          <img id="lb-image" src="" alt="" />
+        </div>
+
+        <div class="lightbox-info">
+          <div>
+            <span class="eyebrow" id="lb-category">Category</span>
+            <h2 id="lb-title" style="font-size:1.65rem;margin-bottom:12px;">Project Title</h2>
+            <p id="lb-desc" style="font-size:0.95rem;line-height:1.65;">Description</p>
+
+            <div class="lightbox-meta">
+              <div class="lightbox-meta-row">
+                <small>Project Type</small>
+                <span id="lb-type">—</span>
+              </div>
+              <div class="lightbox-meta-row">
+                <small>Tools Used</small>
+                <span id="lb-tools">—</span>
+              </div>
+            </div>
+          </div>
+
+          <a id="lb-cta" href="./contact.html" class="btn btn-primary" style="width:100%;">
+            Start a Similar Project
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-banner" data-artboard-item data-drag-y="22" data-snap-label="Live">
+          <div class="cta-banner-content">
+            <h2>Want visuals like these for your brand?</h2>
+            <p>Share your business link or idea — we'll reply fast with a clear plan and estimate.</p>
+          </div>
+          <div class="btn-group">
+            <a href="./contact.html" class="btn btn-white btn-magnetic" data-cursor-label="Live">Start a Project</a>
+            <a href="https://wa.me/918171695355?text=Hi%20PJ%20Workspace!%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light btn-magnetic" data-cursor-label="Chat">WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="./assets/pj-logo.png" alt="PJ Workspace — Digital Marketing, Design &amp; Web" />
+          <p>Digital Marketing • Design • Web. Helping businesses and growing brands across India and worldwide scale online.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+918171695355">+91 8171695355</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Paniyala Road, Roorkee 247667</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <a href="mailto:prajjwal.tech24@gmail.com">prajjwal.tech24@gmail.com</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <a href="https://pjworkspace.online" target="_blank" rel="noopener noreferrer">pjworkspace.online</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> PJ Workspace. All rights reserved.</span>
+        <span>Crafted in India • Serving Worldwide.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/918171695355?text=Hi%20PJ%20Workspace!" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp" data-cursor-label="Chat">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.79 14.08c-.24.68-1.41 1.31-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.72-.17 1.4Z"/></svg>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="./js/main.js" defer></script>
+  <script src="./js/cursor-fx.js" defer></script>
+  <script src="./js/portfolio.js" defer></script>
+</body>
+</html>

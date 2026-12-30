@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Brand Identity Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#063B3A"/>
+      <stop offset="100%" stop-color="#0B6B68"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="670" cy="110" r="140" fill="#E3F1F0" fill-opacity="0.09"/>
+  <circle cx="120" cy="510" r="160" fill="#E3F1F0" fill-opacity="0.07"/>
+  <rect x="110" y="96" width="580" height="408" rx="22" fill="#FFFFFF"/>
+  <rect x="110" y="96" width="230" height="408" rx="22" fill="#E3F1F0"/>
+  <rect x="318" y="96" width="22" height="408" fill="#E3F1F0"/>
+  <polygon points="225,215 280,247 280,310 225,342 170,310 170,247" fill="none" stroke="#063B3A" stroke-width="10"/>
+  <circle cx="225" cy="278" r="22" fill="#0B6B68"/>
+  <text x="225" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#063B3A" letter-spacing="2">ROAST &amp; CO</text>
+  <text x="225" y="414" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="11" fill="#0B6B68" letter-spacing="3">COFFEE HOUSE</text>
+  <text x="382" y="182" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#0B6B68" letter-spacing="2">BRAND IDENTITY KIT</text>
+  <text x="382" y="226" font-family="system-ui, sans-serif" font-weight="800" font-size="32" fill="#0F1717">Visual System</text>
+  <rect x="382" y="256" width="248" height="10" rx="5" fill="#E3F1F0"/>
+  <rect x="382" y="278" width="200" height="10" rx="5" fill="#E3F1F0"/>
+  <rect x="382" y="324" width="54" height="54" rx="12" fill="#063B3A"/>
+  <rect x="448" y="324" width="54" height="54" rx="12" fill="#0B6B68"/>
+  <rect x="514" y="324" width="54" height="54" rx="12" fill="#E3F1F0" stroke="#B7D5D4"/>
+  <rect x="580" y="324" width="54" height="54" rx="12" fill="#F4F8F8" stroke="#CBDCDC"/>
+  <text x="382" y="418" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#4B5E5E">Logo • Menu • Packaging • Social Kit</text>
+  <text x="400" y="556" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#C9E4E3" letter-spacing="1.5">PLACEHOLDER — DROP FILE IN ./assets/portfolio/</text>
+</svg>

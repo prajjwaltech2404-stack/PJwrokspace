@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="E-Commerce Storefront Placeholder">
+  <rect width="800" height="600" fill="#E3F1F0"/>
+  <rect x="76" y="76" width="648" height="448" rx="22" fill="#FFFFFF" stroke="#C6DCDC" stroke-width="2"/>
+  <rect x="108" y="110" width="210" height="32" rx="8" fill="#063B3A"/>
+  <text x="213" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="1">ONDC • AMAZON • WEB</text>
+  <rect x="108" y="170" width="182" height="296" rx="16" fill="#F4F8F8" stroke="#D5E4E4"/>
+  <rect x="128" y="190" width="142" height="150" rx="12" fill="#0B6B68"/>
+  <circle cx="199" cy="265" r="38" fill="#E3F1F0" fill-opacity="0.28"/>
+  <rect x="128" y="362" width="110" height="12" rx="6" fill="#0F1717"/>
+  <rect x="128" y="388" width="84" height="10" rx="5" fill="#0B6B68" fill-opacity="0.4"/>
+  <rect x="128" y="418" width="142" height="30" rx="15" fill="#063B3A"/>
+
+  <rect x="309" y="170" width="182" height="296" rx="16" fill="#F4F8F8" stroke="#D5E4E4"/>
+  <rect x="329" y="190" width="142" height="150" rx="12" fill="#E3F1F0"/>
+  <rect x="366" y="232" width="68" height="68" rx="12" fill="#063B3A"/>
+  <rect x="329" y="362" width="110" height="12" rx="6" fill="#0F1717"/>
+  <rect x="329" y="388" width="84" height="10" rx="5" fill="#0B6B68" fill-opacity="0.4"/>
+  <rect x="329" y="418" width="142" height="30" rx="15" fill="#0B6B68"/>
+
+  <rect x="510" y="170" width="182" height="296" rx="16" fill="#F4F8F8" stroke="#D5E4E4"/>
+  <rect x="530" y="190" width="142" height="150" rx="12" fill="#063B3A"/>
+  <polygon points="601,228 637,292 565,292" fill="#6FDCD5"/>
+  <rect x="530" y="362" width="110" height="12" rx="6" fill="#0F1717"/>
+  <rect x="530" y="388" width="84" height="10" rx="5" fill="#0B6B68" fill-opacity="0.4"/>
+  <rect x="530" y="418" width="142" height="30" rx="15" fill="#0B6B68"/>
+
+  <text x="400" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#0B6B68" letter-spacing="1.4">E-COMMERCE &amp; CATALOG SETUP PREVIEW</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Reel Video Edit Placeholder">
+  <rect width="800" height="600" fill="#063B3A"/>
+  <rect x="275" y="44" width="250" height="456" rx="30" fill="#0B6B68" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="3"/>
+  <circle cx="400" cy="242" r="46" fill="#FFFFFF"/>
+  <polygon points="388,220 426,242 388,264" fill="#063B3A"/>
+  <text x="400" y="336" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">LAUNCH REEL</text>
+  <text x="400" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#CBE8E6" letter-spacing="1.5">9:16 • 30 SEC EDIT</text>
+  <rect x="315" y="418" width="170" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.24"/>
+  <rect x="315" y="418" width="112" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="315" y="446" width="90" height="10" rx="5" fill="#E3F1F0" fill-opacity="0.5"/>
+  <text x="400" y="556" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#BBDADA" letter-spacing="1.5">SHORT-FORM REEL COVER PLACEHOLDER</text>
+</svg>

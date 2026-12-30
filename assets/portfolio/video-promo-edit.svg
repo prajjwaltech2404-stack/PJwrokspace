@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Promo Video Edit Placeholder">
+  <rect width="800" height="600" fill="#F4F8F8"/>
+  <rect x="82" y="96" width="636" height="360" rx="22" fill="#063B3A"/>
+  <circle cx="400" cy="258" r="54" fill="#0B6B68" stroke="#FFFFFF" stroke-width="3"/>
+  <polygon points="386,232 430,258 386,284" fill="#FFFFFF"/>
+  <text x="122" y="148" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#9DE6E1" letter-spacing="2">PREMIERE PRO • MOTION CUT</text>
+  <rect x="118" y="388" width="564" height="38" rx="8" fill="#094D4B"/>
+  <rect x="130" y="398" width="130" height="18" rx="4" fill="#0B6B68"/>
+  <rect x="270" y="398" width="180" height="18" rx="4" fill="#63C7C1"/>
+  <rect x="460" y="398" width="110" height="18" rx="4" fill="#E3F1F0"/>
+  <rect x="580" y="398" width="90" height="18" rx="4" fill="#0B6B68"/>
+  <rect x="336" y="380" width="3" height="54" fill="#FFFFFF"/>
+  <text x="400" y="514" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#0B6B68" letter-spacing="1.4">PROMO VIDEO TIMELINE PREVIEW</text>
+</svg>
