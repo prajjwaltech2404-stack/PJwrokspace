@@ -325,7 +325,7 @@
           delay: 0.1 + idx * 0.07,
           useCursor: idx < ghostPool.length,
           cursorIndex: idx,
-          label: idx === heroItems.length - 1 ? 'Live' : 'Snap!',
+          label: idx === heroItems.length - 1 ? 'Aligned' : 'Snap!',
         });
       });
     }
@@ -575,7 +575,7 @@
             delay: 0.06,
             useCursor: true,
             cursorIndex: idx,
-            label: el.getAttribute('data-snap-label') || 'Live',
+            label: el.getAttribute('data-snap-label') || 'Aligned',
           });
         }
       });
